@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --ef-primary: #b71c1c;
+  --ef-secondary: #d32f2f;
+  --ef-accent: #ff7043;
+  --ef-bg: #fff8f6;
+  --ef-surface: #ffffff;
+  --ef-text: #1a1a1a;
+  --ef-muted: #666666;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: var(--ef-bg);
+  color: var(--ef-text);
+  scroll-behavior: smooth;
+}
+
+[dir="rtl"] body {
+  font-family: "Tajawal", Inter, system-ui, sans-serif;
+}
+
+button,
+a,
+.slider-control,
+.carousel-dot,
+.modal-close,
+.ef-btn-primary,
+.ef-btn-outline {
+  cursor: pointer;
+}
+
+* {
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+}
+
+.ef-card {
+  background: var(--ef-surface);
+  border: 1px solid #f3ddda;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(183, 28, 28, 0.08);
+}
+
+.ef-card:hover {
+  transform: translateY(-4px);
+  border-color: #ebd0cc;
+  box-shadow: 0 18px 40px rgba(183, 28, 28, 0.14);
+}
+
+.ef-btn-primary {
+  background: linear-gradient(135deg, var(--ef-primary), var(--ef-secondary));
+  color: #fff;
+  border-radius: 0.75rem;
+  transition: all 220ms ease;
+}
+
+.ef-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 20px rgba(183, 28, 28, 0.22);
+}
+
+.ef-btn-outline {
+  border: 1px solid #efc5bf;
+  color: var(--ef-primary);
+  background: #fff;
+  border-radius: 0.75rem;
+  transition: all 200ms ease;
+}
+
+.ef-btn-outline:hover {
+  background: #fff1ed;
+}
+
+.ef-modal-backdrop {
+  backdrop-filter: blur(3px);
+}
+
+.slider-control {
+  cursor: pointer;
+}
+
+.carousel-dot {
+  cursor: pointer;
+}
